@@ -7,4 +7,4 @@ Builder shipping on-chain systems, smart contracts, and autonomous agents — fr
 - **Track** — Ledger transaction calculator with an autonomous Kane CLI verification loop ([live](https://track-agent-kanecli.vercel.app/))
 - **BugPay** — Confidential Web3 bug bounty protocol using iExec TEE and Safe multisig ([live](https://bugpay.vercel.app))
 
-X: [@rexkillz_](https://x.com/rexkillz_)
+Portfolio: [rexbuilds.vercel.app](https://rexbuilds.vercel.app/) · X: [@rexkillz_](https://x.com/rexkillz_)
